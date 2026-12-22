@@ -140,7 +140,7 @@ jobs:
 
       - name: Setup Flux CLI
         if: inputs.flux-version != ''
-        uses: fluxcd/flux2/action@23dcfe98fe672acdf44ecd9c60cbac41b57f5de8  # v2.10.1
+        uses: fluxcd/flux2/action@efb8df68d7ecc2ad693d86f8472d27f6b65236ac  # v2.10.2
         with:
           version: ${{ inputs.flux-version }}
           token: ${{ github.token }}
@@ -200,7 +200,7 @@ jobs:
 
       - name: Setup Flux CLI
         if: inputs.flux-version != ''
-        uses: fluxcd/flux2/action@23dcfe98fe672acdf44ecd9c60cbac41b57f5de8  # v2.10.1
+        uses: fluxcd/flux2/action@efb8df68d7ecc2ad693d86f8472d27f6b65236ac  # v2.10.2
         with:
           version: ${{ inputs.flux-version }}
           token: ${{ github.token }}
@@ -266,7 +266,7 @@ jobs:
       - name: Comment diff on PR
         if: ${{ inputs.comment-on-pr && steps.diff.outputs.has-diff == 'true' }}
         continue-on-error: true
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88  # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe  # v4.0.2
         with:
           GITHUB_TOKEN: ${{ github.token }}
           header: ${{ inputs.comment-header-prefix }}/${{ matrix.cluster }}/${{ matrix.resource }}
